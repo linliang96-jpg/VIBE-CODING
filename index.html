@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Website đầu tiên của tôi</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>Xin chào! Mình đang học Vibe Coding</h1>
+
+        <p>Đây là website đầu tiên mình tự tạo bằng AI.</p>
+        <p id="message" aria-live="polite"></p>
+
+        <div class="name-field">
+            <label for="userName">Tên của bạn</label>
+            <input type="text" id="userName" placeholder="Ví dụ: Minh Anh">
+        </div>
+
+        <button id="helloButton" class="primary-button">Gửi lời chào</button>
+
+        <p id="greeting"></p>
+
+        <div class="secondary-actions">
+            <button class="secondary-button" onclick="showMessage()">
+                Nhấn vào đây
+            </button>
+            <button class="secondary-button" onclick="resetCount()">Đặt lại</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+
+</html>
